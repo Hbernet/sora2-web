@@ -84,7 +84,7 @@
    
    **Text-to-Video:**
    - Enter your video description in the text area
-   - Set the duration (1-60 seconds)
+   - Set the duration (1-15 seconds)
    - Set the resolution (e.g., 1280x720)
    - Click "Generate Video"
    
@@ -213,7 +213,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
    
    **文本转视频:**
    - 在文本框中输入视频描述
-   - 设置时长（1-60 秒）
+   - 设置时长（1-15 秒）
    - 设置分辨率（例如：1280x720）
    - 点击"生成视频"
    
